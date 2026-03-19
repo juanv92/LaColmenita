@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Juan Vanegas, Guastavo Villalobos, Alejandro Olmos">
+    <title>Contacto | Ferretería y Cerrajería La Colmenita</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+            <img src="./multimedia/logo1.png" alt="La Colmenita">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Nuestros Servicios</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="conocenos.html">Conócenos</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="fade-in">
+        <section class="base" style="height: 150px;">
+            <h1>Contacto</h1>
+            <p>Estamos para servirte</p>
+        </section>
+
+        <article class="contacto-container">
+            <section class="info-contacto">
+                <h3>Información de la Cerrajería</h3>
+                <p><strong>Dirección:</strong> Calle 65 # 11-38</p>
+                <p><strong>Horarios:</strong> Lunes a Sábado: 8:30 AM a 7:00 PM</p>
+                <p><strong>Teléfono Fijo:</strong> 6014660548</p>
+                <p><strong>Celulares:</strong> 31435544508 - 3103413712</p>
+                <hr style="margin: 1.5rem 0; border: 0; border-top: 1px solid var(--amarillo);">
+                <p><em>"Excelentes productos y servicios, ¡Llámanos!"</em></p>
+            </section>
+
+            <section class="formulario">
+                <form action="#">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" value="Ingresa tu Nombre" required>
+
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" value="Correo Electronico" required>
+
+                    <label for="tel">Número de Teléfono</label>
+                    <input type="tel" id="tel" value="3XXXXXXXXX">
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="4">Excelentes productos y servicios, Deja tu mensaje y te contactaremos</textarea>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                </form>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2025 La Colmenita. Todos los derechos reservados.</p>
+        <p class="socials">
+           <a href="https://www.facebook.com/share/1Q2gLbe8fb/">Facebook</a> | <a href="https://wa.me/+573103413712">WhatsApp</a>
+        </p>
+    </footer>
+
+</body>
+</html>
